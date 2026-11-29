@@ -4,6 +4,10 @@ Aplicação web progressiva (**PWA**) para criação e personalização visual d
 
 🔗 **Demonstração online:** https://rogerinhoam.github.io/cardapio-gourmet-pwa/
 
+## 📸 Prévia
+
+![Prévia da interface](./docs/preview.png)
+
 ---
 
 ## ✨ Funcionalidades
